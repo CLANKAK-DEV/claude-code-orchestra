@@ -1,0 +1,9 @@
+{
+    "name":  "security-privacy",
+    "version":  "0.1.0",
+    "description":  "Security and privacy specialists: threat modeling, secrets, pentesting, XSS/CSP, mobile and API security, AI-code audits, supply chain, privacy, CI hardening, prompt injection.",
+    "author":  {
+                   "name":  "local"
+               },
+    "license":  "MIT"
+}

@@ -1,0 +1,19 @@
+# Local results and caches
+test-results/
+__pycache__/
+*.pyc
+
+# Never commit private or machine-specific files
+denylist.txt
+.env
+.env.*
+*.pem
+*.key
+settings.local.json
+.credentials.json
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

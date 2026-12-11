@@ -1,0 +1,9 @@
+{
+    "name":  "mobile-release",
+    "version":  "0.1.0",
+    "description":  "Store and rollout specialists: submission review, staged rollout health, store listing optimization.",
+    "author":  {
+                   "name":  "local"
+               },
+    "license":  "MIT"
+}

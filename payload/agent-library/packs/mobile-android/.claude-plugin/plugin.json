@@ -1,0 +1,9 @@
+{
+    "name":  "mobile-android",
+    "version":  "0.1.0",
+    "description":  "Native Android specialists: Gradle/Kotlin build fixes, Compose performance, Glance widgets, Room migrations, coroutines, Hilt, background work, KMP.",
+    "author":  {
+                   "name":  "local"
+               },
+    "license":  "MIT"
+}

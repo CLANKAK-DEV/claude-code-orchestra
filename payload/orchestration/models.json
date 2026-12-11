@@ -1,0 +1,26 @@
+{
+  "$comment": "Central model routing. Edit this file to change which model an agent uses. Agent files do not need to change: the orchestrator passes the model of the agent's tier on every dispatch. Allowed model values: opus, sonnet, haiku.",
+  "version": 1,
+  "tiers": {
+    "heavy": "opus",
+    "standard": "sonnet",
+    "light": "haiku"
+  },
+  "defaultTier": "standard",
+  "agents": {
+    "architect": "heavy",
+    "security": "heavy",
+    "backend": "standard",
+    "frontend": "standard",
+    "android-engineer": "standard",
+    "flutter-engineer": "standard",
+    "firebase-engineer": "standard",
+    "mobile-release": "standard",
+    "code-reviewer": "standard",
+    "verifier": "standard",
+    "lib-reader": "standard",
+    "lib-runner": "standard",
+    "lib-writer": "standard",
+    "docs-writer": "light"
+  }
+}

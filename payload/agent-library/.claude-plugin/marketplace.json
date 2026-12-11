@@ -1,0 +1,54 @@
+{
+    "name":  "claude-code-orchestra",
+    "owner":  {
+                  "name":  "local"
+              },
+    "metadata":  {
+                     "version":  "0.1.0",
+                     "description":  "Local agent library: domain packs, disabled by default, enabled per project."
+                 },
+    "plugins":  [
+                    {
+                        "name":  "mobile-android",
+                        "source":  "./packs/mobile-android",
+                        "description":  "Native Android specialists: Gradle/Kotlin build fixes, Compose performance, Glance widgets, Room migrations, coroutines, Hilt, background work, KMP.",
+                        "version":  "0.1.0",
+                        "category":  "agents"
+                    },
+                    {
+                        "name":  "flutter",
+                        "source":  "./packs/flutter",
+                        "description":  "Flutter specialists: build fixes, widget review, state management, performance profiling, platform channels, testing.",
+                        "version":  "0.1.0",
+                        "category":  "agents"
+                    },
+                    {
+                        "name":  "firebase-data",
+                        "source":  "./packs/firebase-data",
+                        "description":  "Firebase and database specialists: Firestore modeling and rules audits, FCM, Firebase cost, Postgres tuning, schema design, migration planning.",
+                        "version":  "0.1.0",
+                        "category":  "agents"
+                    },
+                    {
+                        "name":  "mobile-release",
+                        "source":  "./packs/mobile-release",
+                        "description":  "Store and rollout specialists: submission review, staged rollout health, store listing optimization.",
+                        "version":  "0.1.0",
+                        "category":  "agents"
+                    },
+                    {
+                        "name":  "security-privacy",
+                        "source":  "./packs/security-privacy",
+                        "description":  "Security and privacy specialists: threat modeling, secrets, pentesting, XSS/CSP, mobile and API security, AI-code audits, supply chain, privacy, CI hardening, prompt injection.",
+                        "version":  "0.1.0",
+                        "category":  "agents"
+                    },
+                    {
+                        "name":  "qa-testing",
+                        "source":  "./packs/qa-testing",
+                        "description":  "QA specialists: Playwright e2e, load testing, flaky tests, a11y automation, visual regression, test gaps, chaos, exploratory, unit/component/contract tests, silent failures, test strategy, cross-browser.",
+                        "version":  "0.1.0",
+                        "category":  "agents"
+                    }
+                ]
+}

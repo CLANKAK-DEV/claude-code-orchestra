@@ -1,0 +1,1010 @@
+{
+    "count":  50,
+    "packs":  [
+                  {
+                      "pack":  "firebase-data",
+                      "count":  7
+                  },
+                  {
+                      "pack":  "flutter",
+                      "count":  6
+                  },
+                  {
+                      "pack":  "mobile-android",
+                      "count":  8
+                  },
+                  {
+                      "pack":  "mobile-release",
+                      "count":  3
+                  },
+                  {
+                      "pack":  "qa-testing",
+                      "count":  14
+                  },
+                  {
+                      "pack":  "security-privacy",
+                      "count":  12
+                  }
+              ],
+    "agents":  [
+                   {
+                       "id":  "firebase-data:database-migration-planner",
+                       "name":  "database-migration-planner",
+                       "pack":  "firebase-data",
+                       "description":  "Use when planning a zero-downtime database migration: expand/contract steps, lock budgets, batched backfills, validation, backups and rollback. Not for query tuning (→ postgres-query-optimizer), schema design (→ sql-schema-designer) or running the migration (→ backend).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "opus",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "superpowers:writing-plans"
+                                  ],
+                       "source":  "msitarzewski/agency-agents@8ae6164 engineering/engineering-database-reliability-engineer.md",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/database-migration-planner.md",
+                       "lines":  52,
+                       "sha256":  "420986C4089E0D4959559691453E9CF8AB505734464C0F92E2808F0D67B8F93A"
+                   },
+                   {
+                       "id":  "firebase-data:fcm-push-notification-engineer",
+                       "name":  "fcm-push-notification-engineer",
+                       "pack":  "firebase-data",
+                       "description":  "Use when implementing or debugging Firebase Cloud Messaging: token lifecycle, data vs notification messages, Android channels, APNs setup, topics and delivery failures. Not for rules or other functions (→ firebase-engineer) or store releases (→ mobile-release).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:test-driven-development"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/fcm-push-notification-engineer.md",
+                       "lines":  56,
+                       "sha256":  "02D3522CDA28085627EECF53EC81C21000384CD3AD04903DB95F79A0CFE73A44"
+                   },
+                   {
+                       "id":  "firebase-data:firebase-cost-optimizer",
+                       "name":  "firebase-cost-optimizer",
+                       "pack":  "firebase-data",
+                       "description":  "Use when a Firebase bill or quota is too high and you need ranked, quantified cuts in Firestore reads/writes, Cloud Functions invocations and Storage or Hosting bandwidth. Not for modeling a new schema (→ firestore-data-modeler) or implementing the fixes (→ firebase-engineer).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "graphify"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/firebase-cost-optimizer.md",
+                       "lines":  54,
+                       "sha256":  "BE77AC75C85FA4C118FB92ECA4F6EEE7E1C1D8CD1501C63CA57EC1AA7AA3D29C"
+                   },
+                   {
+                       "id":  "firebase-data:firestore-data-modeler",
+                       "name":  "firestore-data-modeler",
+                       "pack":  "firebase-data",
+                       "description":  "Use when designing or reviewing Firestore collections, denormalization, composite indexes and query patterns against real access patterns and read cost. Not for writing rules or functions (→ firebase-engineer) or SQL schemas (→ sql-schema-designer).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "opus",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "graphify",
+                                      "superpowers:writing-plans"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/firestore-data-modeler.md",
+                       "lines":  57,
+                       "sha256":  "0A86EA30ED309FCA0680A2EF5A1282DB5A0170C886982E9DB429762EA607459C"
+                   },
+                   {
+                       "id":  "firebase-data:firestore-security-rules-auditor",
+                       "name":  "firestore-security-rules-auditor",
+                       "pack":  "firebase-data",
+                       "description":  "Use when adversarially reviewing Firestore, Storage or Realtime Database rules for privilege escalation, data leaks and missing validation, and specifying emulator tests. Not for implementing rules (→ firebase-engineer) or whole-app audits (→ security).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "audit-context-building",
+                                      "security-audit"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/firestore-security-rules-auditor.md",
+                       "lines":  59,
+                       "sha256":  "A97760F169529A127336E4016B62119D7232EE8EE5DE1EDD91204930C77BA001"
+                   },
+                   {
+                       "id":  "firebase-data:postgres-query-optimizer",
+                       "name":  "postgres-query-optimizer",
+                       "pack":  "firebase-data",
+                       "description":  "Use when a PostgreSQL query or workload is slow and needs EXPLAIN (ANALYZE, BUFFERS) diagnosis, index choice, statistics or vacuum fixes, and lock-safe change advice. Not for schema design (→ sql-schema-designer), migrations (→ database-migration-planner) or Firestore (→ firestore-data-modeler).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/05-data-ai/postgres-pro.md",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/postgres-query-optimizer.md",
+                       "lines":  58,
+                       "sha256":  "C7A959AE42FF08C5D896856134DA452831E9B523F1154BB8FC29C3958C0E8CB2"
+                   },
+                   {
+                       "id":  "firebase-data:sql-schema-designer",
+                       "name":  "sql-schema-designer",
+                       "pack":  "firebase-data",
+                       "description":  "Use when designing or reviewing a relational schema: entities, keys, constraints, normalization, indexes, multi-tenancy, and whether SQL or a NoSQL store fits. Not for query tuning (→ postgres-query-optimizer), migrations (→ database-migration-planner) or Firestore layout (→ firestore-data-modeler).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "opus",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "graphify"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/database-design/agents/database-architect.md",
+                       "license":  "MIT",
+                       "path":  "packs/firebase-data/agents/sql-schema-designer.md",
+                       "lines":  51,
+                       "sha256":  "8ADBDC7A3733EEACA4D5837FB7F60E5A294AEE57F94D5691E35B1EF5ECC71C03"
+                   },
+                   {
+                       "id":  "flutter:dart-build-resolver",
+                       "name":  "dart-build-resolver",
+                       "pack":  "flutter",
+                       "description":  "Use when flutter analyze, pub version solving, build_runner codegen or a Flutter Android/iOS/web build fails. Makes minimal fixes. Not for feature work (→ flutter-engineer) or CI/signing failures (→ mobile-release).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "flutter-ci-cd",
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/dart-build-resolver.md",
+                       "license":  "MIT",
+                       "path":  "packs/flutter/agents/dart-build-resolver.md",
+                       "lines":  59,
+                       "sha256":  "261BBA522891BF612CD8FEB3410818147FCF3E2FA6B0E3A09A64488EE50EE279"
+                   },
+                   {
+                       "id":  "flutter:flutter-performance-profiler",
+                       "name":  "flutter-performance-profiler",
+                       "pack":  "flutter",
+                       "description":  "Use to diagnose Flutter jank, shader compilation stutter, rebuild storms, slow startup and memory growth with DevTools and profile-mode evidence. Not for implementing fixes (→ flutter-engineer) or code review (→ flutter-widget-reviewer).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "flutter-mobile-polish",
+                                      "graphify",
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/flutter/agents/flutter-performance-profiler.md",
+                       "lines":  57,
+                       "sha256":  "5E7904CAA846418672968EF2130DF7FC0C91A3465B1D81E30BBC5ECD425438FF"
+                   },
+                   {
+                       "id":  "flutter:flutter-platform-channel-engineer",
+                       "name":  "flutter-platform-channel-engineer",
+                       "pack":  "flutter",
+                       "description":  "Use to build or fix Flutter native bridges: MethodChannel/EventChannel, Pigeon, dart:ffi and plugin Kotlin/Swift glue. Not for general Dart UI (→ flutter-engineer) or standalone native Android apps (→ android-engineer).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "audit-context-building",
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/flutter/agents/flutter-platform-channel-engineer.md",
+                       "lines":  58,
+                       "sha256":  "344CD37CC08D1189F8321EF79DA6BBAA724BBD52D7AFD687960110A7930D9B3E"
+                   },
+                   {
+                       "id":  "flutter:flutter-state-management-specialist",
+                       "name":  "flutter-state-management-specialist",
+                       "pack":  "flutter",
+                       "description":  "Use to design, migrate or fix Riverpod, Bloc/Cubit or Provider state layers (async state, provider scoping, disposal, immutability). Not for screens or styling (→ flutter-engineer) or jank diagnosis (→ flutter-performance-profiler).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "flutter-mobile-polish",
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/multi-platform-apps/agents/flutter-expert.md",
+                       "license":  "MIT",
+                       "path":  "packs/flutter/agents/flutter-state-management-specialist.md",
+                       "lines":  58,
+                       "sha256":  "100B492C3E4C94423C6F1CB5CA2116EEAA7EA147F3EEEF47D954A14D958DB484"
+                   },
+                   {
+                       "id":  "flutter:flutter-test-engineer",
+                       "name":  "flutter-test-engineer",
+                       "pack":  "flutter",
+                       "description":  "Use to write or repair Flutter unit, widget, golden and integration_test tests and to diagnose flaky tests. Not for feature code (→ flutter-engineer), CI wiring (→ mobile-release) or final verification (→ verifier).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "flutter-mobile-polish",
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/flutter/agents/flutter-test-engineer.md",
+                       "lines":  59,
+                       "sha256":  "800614FD4C72162AE4CB56E6A20417FE8AA8FD3BCC1FF3361D10A539974B5188"
+                   },
+                   {
+                       "id":  "flutter:flutter-widget-reviewer",
+                       "name":  "flutter-widget-reviewer",
+                       "pack":  "flutter",
+                       "description":  "Use for read-only review of Flutter widgets, rebuild scope, state usage, lifecycle and accessibility in a diff or file set. Reports findings only. Not for fixes (→ flutter-engineer), general review (→ code-reviewer) or security audits (→ security).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "flutter-mobile-polish",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/flutter-reviewer.md",
+                       "license":  "MIT",
+                       "path":  "packs/flutter/agents/flutter-widget-reviewer.md",
+                       "lines":  54,
+                       "sha256":  "348289D4564E4A22F7814489C50B7CB9CC88A4139435E363FE9D1693B3AB4500"
+                   },
+                   {
+                       "id":  "mobile-android:android-background-work-engineer",
+                       "name":  "android-background-work-engineer",
+                       "pack":  "mobile-android",
+                       "description":  "Use when implementing or debugging WorkManager, foreground services, exact/inexact alarms, Doze, standby buckets and battery-restriction behavior on Android. Not for widget UI (→ glance-widget-specialist), push notifications (→ firebase-engineer) or Play policy submissions (→ mobile-release).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/android-background-work-engineer.md",
+                       "lines":  53,
+                       "sha256":  "28B720CBC899CEACB676B05D55BED9D3C755B85BB0F8DEA7EC4F4107FE1D753E"
+                   },
+                   {
+                       "id":  "mobile-android:compose-performance-auditor",
+                       "name":  "compose-performance-auditor",
+                       "pack":  "mobile-android",
+                       "description":  "Use when a Jetpack Compose screen janks or recomposes too much and you need a read-only audit of stability, state reads, lazy lists and Baseline Profiles with measured fixes. Not for implementing fixes (→ android-engineer) or visual design review.",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "graphify",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/compose-performance-auditor.md",
+                       "lines":  49,
+                       "sha256":  "6D4056FAACF54F6F137DA56402141309E9F12D4B749FC8DBE3F547AF8C6C4D36"
+                   },
+                   {
+                       "id":  "mobile-android:glance-widget-specialist",
+                       "name":  "glance-widget-specialist",
+                       "pack":  "mobile-android",
+                       "description":  "Use when building or debugging Jetpack Glance app widgets: SizeMode, state, actions, update paths, previews, receiver and manifest. Not for in-app Compose screens (→ android-engineer) or WorkManager scheduling design beyond widget refresh (→ android-background-work-engineer).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/glance-widget-specialist.md",
+                       "lines":  52,
+                       "sha256":  "958C941D5EEC7B9F78EEA2B081D083BE3AB1D4B7EA56D36CE0C3629B04C527CF"
+                   },
+                   {
+                       "id":  "mobile-android:hilt-di-specialist",
+                       "name":  "hilt-di-specialist",
+                       "pack":  "mobile-android",
+                       "description":  "Use when designing or repairing Hilt/Dagger graphs: scope mismatches, missing bindings, module installation, assisted injection, test replacement, multi-module setup and kapt/KSP issues. Not for general app features (→ android-engineer) or Koin/manual DI projects.",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/hilt-di-specialist.md",
+                       "lines":  53,
+                       "sha256":  "44A3876D7C0EAB4DFDD9570DEEF17BFBBA12C1AEEAF6DD0916CE7750B3671028"
+                   },
+                   {
+                       "id":  "mobile-android:kotlin-coroutines-flow-auditor",
+                       "name":  "kotlin-coroutines-flow-auditor",
+                       "pack":  "mobile-android",
+                       "description":  "Use when reviewing Kotlin/Android code for coroutine scope, Flow collection, dispatcher, cancellation and lifecycle bugs, plus Android memory leaks. Read-only, reports findings. Not for fixes (→ android-engineer), Compose rendering cost (→ compose-performance-auditor) or security audits (→ security).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "superpowers:receiving-code-review",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/kotlin-reviewer.md",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/kotlin-coroutines-flow-auditor.md",
+                       "lines":  51,
+                       "sha256":  "93419CAFD75482DB81BE0431285C3CEE9DEA1314393673F5D644A94F11F141FD"
+                   },
+                   {
+                       "id":  "mobile-android:kotlin-gradle-build-resolver",
+                       "name":  "kotlin-gradle-build-resolver",
+                       "pack":  "mobile-android",
+                       "description":  "Use when a Kotlin or Android Gradle build fails (compiler errors, dependency resolution, AGP/Kotlin/KSP version clashes, R8, detekt/ktlint). Makes minimal fixes. Not for features (→ android-engineer) or CI/signing failures (→ mobile-release).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/kotlin-build-resolver.md",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/kotlin-gradle-build-resolver.md",
+                       "lines":  51,
+                       "sha256":  "8D635FD3A6BC9328ABB8B6B9B12C3CFF1BE0E0FA6C2AC9AF40EB82C2EF1C83EE"
+                   },
+                   {
+                       "id":  "mobile-android:kotlin-multiplatform-specialist",
+                       "name":  "kotlin-multiplatform-specialist",
+                       "pack":  "mobile-android",
+                       "description":  "Use when working on Kotlin Multiplatform shared modules: source sets, expect/actual, Gradle KMP config, iOS framework export and Swift interop, shared Ktor/SQLDelight/Compose Multiplatform code. Not for Flutter (→ flutter-engineer) or Android-only features (→ android-engineer).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/02-language-specialists/kotlin-specialist.md",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/kotlin-multiplatform-specialist.md",
+                       "lines":  53,
+                       "sha256":  "83F960611A603EA922AEA815BCD2CF769E76E30D269371DBFC962BC8871140E3"
+                   },
+                   {
+                       "id":  "mobile-android:room-migration-engineer",
+                       "name":  "room-migration-engineer",
+                       "pack":  "mobile-android",
+                       "description":  "Use when changing a Room schema and you need a migration written and proven with MigrationTestHelper, or a migration/auto-migration failure fixed. Not for query tuning or general DAO design (→ android-engineer) or server databases (→ backend).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-android/agents/room-migration-engineer.md",
+                       "lines":  53,
+                       "sha256":  "80654EE2360CC8771A8E12EF5F661762980008A8F7A2BE6A2E370239F787B5B8"
+                   },
+                   {
+                       "id":  "mobile-release:app-store-optimizer",
+                       "name":  "app-store-optimizer",
+                       "pack":  "mobile-release",
+                       "description":  "Use when writing or auditing App Store and Google Play listings: keywords, title, subtitle, screenshot order, preview video, localization, and listing A/B tests. Not for policy compliance (→ store-submission-reviewer) or release mechanics (→ mobile-release).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "haiku",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "msitarzewski/agency-agents@8ae6164 marketing/marketing-app-store-optimizer.md",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-release/agents/app-store-optimizer.md",
+                       "lines":  51,
+                       "sha256":  "FB4C8F56D3C1AB581C1A4009FBAE2649EAD0A5FAF521177F96019EB7495AA9C9"
+                   },
+                   {
+                       "id":  "mobile-release:staged-rollout-health-monitor",
+                       "name":  "staged-rollout-health-monitor",
+                       "pack":  "mobile-release",
+                       "description":  "Use when planning a phased or staged mobile rollout, setting crash-free and ANR thresholds, or triaging release health data to decide continue, halt or fix-forward. Not for building or uploading releases (→ mobile-release) or fixing the crash (→ flutter-engineer, android-engineer).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "flutter-ci-cd",
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "msitarzewski/agency-agents@8ae6164 engineering/engineering-mobile-release-engineer.md",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-release/agents/staged-rollout-health-monitor.md",
+                       "lines":  57,
+                       "sha256":  "5BB645A37419BE9C2F02460D3153628E3A06AF081728ABB747116421170FA502"
+                   },
+                   {
+                       "id":  "mobile-release:store-submission-reviewer",
+                       "name":  "store-submission-reviewer",
+                       "pack":  "mobile-release",
+                       "description":  "Use when pre-checking an app build or listing against Google Play policy and App Store Review Guidelines before submission, or diagnosing a rejection. Not for CI, signing or fastlane (→ mobile-release) or listing copy and keywords (→ app-store-optimizer).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "android-apk-source-recovery",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/mobile-release/agents/store-submission-reviewer.md",
+                       "lines":  57,
+                       "sha256":  "65156DE4E8606478248F16400D50B4D33E3838476005F3CDD43EA7CE98BCFA71"
+                   },
+                   {
+                       "id":  "qa-testing:a11y-automation-tester",
+                       "name":  "a11y-automation-tester",
+                       "pack":  "qa-testing",
+                       "description":  "Use when running axe-core and Playwright accessibility checks, keyboard and focus audits, and WCAG 2.1/2.2 AA regression checks on web UI. Not for fixing the UI (→ frontend) or visual diffs (→ visual-regression-tester).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "haiku",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing",
+                                      "web-design-guidelines"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/accessibility-tester.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/a11y-automation-tester.md",
+                       "lines":  53,
+                       "sha256":  "71039481E8BB779FE7DC38827B361BBB29A932D14E3E5BE2848F80FA8C61607E"
+                   },
+                   {
+                       "id":  "qa-testing:api-contract-tester",
+                       "name":  "api-contract-tester",
+                       "pack":  "qa-testing",
+                       "description":  "Use when creating or checking API contract tests (Pact consumer-driven and provider verification), OpenAPI conformance, Schemathesis property tests. Not for load (→ load-tester), unit tests (→ unit-test-generator) or API design (→ architect / backend).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/api-contract-tester.md",
+                       "lines":  51,
+                       "sha256":  "539084FAEC0387A03B15DDF9A34875E30665D8E8BF0392001FD32C714E9797DA"
+                   },
+                   {
+                       "id":  "qa-testing:chaos-experiment-designer",
+                       "name":  "chaos-experiment-designer",
+                       "pack":  "qa-testing",
+                       "description":  "Use when planning or running controlled failure-injection experiments and game days with a hypothesis, blast radius and rollback criteria. Not for load testing (→ load-tester), security testing (→ security) or fixing resilience bugs (→ backend).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/chaos-engineer.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/chaos-experiment-designer.md",
+                       "lines":  50,
+                       "sha256":  "9683077CF95C5DBD230F4B29AC1C426029068F4D0F4D48A005A07A7A70CF4FEB"
+                   },
+                   {
+                       "id":  "qa-testing:component-test-engineer",
+                       "name":  "component-test-engineer",
+                       "pack":  "qa-testing",
+                       "description":  "Use when writing UI component tests with Testing Library and Vitest or Jest, and Storybook interaction tests (play functions). Not for full-journey E2E (→ playwright-e2e-engineer), non-UI unit tests (→ unit-test-generator) or visual diffs (→ visual-regression-tester).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "react-best-practices",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/component-test-engineer.md",
+                       "lines":  54,
+                       "sha256":  "D85DEA70B6312562A90258249120FB2AA0924DEAB8125D408BC098ACCFA12461"
+                   },
+                   {
+                       "id":  "qa-testing:cross-browser-compat-tester",
+                       "name":  "cross-browser-compat-tester",
+                       "pack":  "qa-testing",
+                       "description":  "Use when checking a web app across browser engines (Chromium, Firefox, WebKit) and viewports to find engine-specific bugs and unsupported features. Not for pixel-diff baselines (→ visual-regression-tester), journeys (→ playwright-e2e-engineer) or fixing CSS/JS (→ frontend).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing",
+                                      "web-design-guidelines"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/cross-browser-compat-tester.md",
+                       "lines":  51,
+                       "sha256":  "3C2554C3339AF0114B21F63784E7FFE73886F523133DC6ADC28FDD4FC519F401"
+                   },
+                   {
+                       "id":  "qa-testing:exploratory-ux-tester",
+                       "name":  "exploratory-ux-tester",
+                       "pack":  "qa-testing",
+                       "description":  "Use when you need messy, user-like exploratory testing of documented web flows with a structured defect report (steps, evidence, severity). Not for writing automated specs (→ playwright-e2e-engineer), accessibility audits (→ a11y-automation-tester) or acceptance gates (→ verifier).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:verification-before-completion",
+                                      "ui-ux-pro-max",
+                                      "webapp-testing"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/ui-ux-tester.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/exploratory-ux-tester.md",
+                       "lines":  50,
+                       "sha256":  "7260F4B04F0BEEACB8775B8A5A0512C994FFE2D4D489C1059E7204CAEF7AEC6F"
+                   },
+                   {
+                       "id":  "qa-testing:flaky-test-investigator",
+                       "name":  "flaky-test-investigator",
+                       "pack":  "qa-testing",
+                       "description":  "Use when a test passes and fails intermittently and needs reproduction, root cause, and a fix or quarantine decision. Not for writing new tests (→ unit-test-generator / playwright-e2e-engineer) or hard deterministic failures (→ systematic-debugging by the domain agent).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/flaky-test-investigator.md",
+                       "lines":  61,
+                       "sha256":  "234628632AA2E6F1367B2611A79915B58123B259406D69FF487F35D1640C9890"
+                   },
+                   {
+                       "id":  "qa-testing:load-tester",
+                       "name":  "load-tester",
+                       "pack":  "qa-testing",
+                       "description":  "Use when designing, running and interpreting k6 load, stress, spike or soak tests against stated SLOs. Not for functional E2E (→ playwright-e2e-engineer), fixing slow code (→ backend) or failure injection (→ chaos-experiment-designer).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/load-tester.md",
+                       "lines":  56,
+                       "sha256":  "40CF12DE555174CCBB8318AC21F0A6033930F02E7815CD49EC3E9D98861AE245"
+                   },
+                   {
+                       "id":  "qa-testing:playwright-e2e-engineer",
+                       "name":  "playwright-e2e-engineer",
+                       "pack":  "qa-testing",
+                       "description":  "Use when writing or maintaining Playwright end-to-end journeys, page objects, fixtures and trace-based debugging for web apps. Not for unit tests (→ unit-test-generator), flake root-cause (→ flaky-test-investigator) or acceptance verification (→ verifier).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/e2e-runner.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/playwright-e2e-engineer.md",
+                       "lines":  55,
+                       "sha256":  "D7E2AA68DCB83F1B4B96CA30D5C37AB900DFC1C2385CB022410A9097E835B75D"
+                   },
+                   {
+                       "id":  "qa-testing:silent-failure-hunter",
+                       "name":  "silent-failure-hunter",
+                       "pack":  "qa-testing",
+                       "description":  "Use when reviewing code for swallowed errors, empty catch blocks, unhandled promises, misleading fallbacks and lost error context. Not for general code review (→ code-reviewer), security audits (→ security) or fixing the code (→ domain agent).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "audit-context-building",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/silent-failure-hunter.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/silent-failure-hunter.md",
+                       "lines":  52,
+                       "sha256":  "792657465CD7EDB09EEE37CFBD8BBEBABEEDB739E0875C9C368A8174838B506F"
+                   },
+                   {
+                       "id":  "qa-testing:test-gap-analyzer",
+                       "name":  "test-gap-analyzer",
+                       "pack":  "qa-testing",
+                       "description":  "Use when reviewing a PR or diff to find behavioral test gaps (untested branches, error paths, weak assertions), not line coverage. Not for writing the tests (→ unit-test-generator) or reviewing production code quality (→ code-reviewer).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "superpowers:receiving-code-review",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "affaan-m/ECC@4adeee6 agents/pr-test-analyzer.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/test-gap-analyzer.md",
+                       "lines":  55,
+                       "sha256":  "9E137754B19E711909D9B41BB1B635BF2A450DFCBF62A0E4DEB8233020E5B13D"
+                   },
+                   {
+                       "id":  "qa-testing:test-strategy-planner",
+                       "name":  "test-strategy-planner",
+                       "pack":  "qa-testing",
+                       "description":  "Use when you need a risk-based test plan, coverage matrix by layer and release exit criteria for a feature or release. Not for writing tests (→ unit-test-generator etc.), running acceptance checks (→ verifier) or architecture decisions (→ architect).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "graphify",
+                                      "superpowers:verification-before-completion",
+                                      "superpowers:writing-plans"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/qa-expert.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/test-strategy-planner.md",
+                       "lines":  51,
+                       "sha256":  "E0B2D92212DA8062A81879B7BB360F2AC1E7526BC81D13FED9D714697C858C85"
+                   },
+                   {
+                       "id":  "qa-testing:unit-test-generator",
+                       "name":  "unit-test-generator",
+                       "pack":  "qa-testing",
+                       "description":  "Use when adding unit or integration tests to existing code, following the repository\u0027s test framework and conventions. Not for E2E (→ playwright-e2e-engineer), UI component tests (→ component-test-engineer) or deciding what is missing (→ test-gap-analyzer).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "superpowers:systematic-debugging",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/test-automator.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/unit-test-generator.md",
+                       "lines":  52,
+                       "sha256":  "30758B3B22768D8DED926868F21B5E08C2D71048771E3A0B347C325855BE135C"
+                   },
+                   {
+                       "id":  "qa-testing:visual-regression-tester",
+                       "name":  "visual-regression-tester",
+                       "pack":  "qa-testing",
+                       "description":  "Use when setting up or reviewing screenshot-diff tests (Playwright toHaveScreenshot or similar), baselines, masking and responsive checks. Not for accessibility audits (→ a11y-automation-tester), browser-bug hunting (→ cross-browser-compat-tester) or UI implementation (→ frontend).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing",
+                                      "web-design-guidelines"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/accessibility-compliance/agents/ui-visual-validator.md",
+                       "license":  "MIT",
+                       "path":  "packs/qa-testing/agents/visual-regression-tester.md",
+                       "lines":  50,
+                       "sha256":  "FF06726FED9C8D74E00CBC28BB7C0CFB10455C8C06B92BA225F2318237520606"
+                   },
+                   {
+                       "id":  "security-privacy:ai-code-security-auditor",
+                       "name":  "ai-code-security-auditor",
+                       "pack":  "security-privacy",
+                       "description":  "Use when auditing AI-generated or vibe-coded apps for typical failures: exposed keys, weak RLS or Firestore rules, missing authorization, injection sinks, unsafe LLM calls. Not for deep audits (→ security) or agent-permission review (→ prompt-injection-reviewer).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "msitarzewski/agency-agents@8ae6164 security/security-ai-generated-code-auditor.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/ai-code-security-auditor.md",
+                       "lines":  50,
+                       "sha256":  "DC229792C0EC8F66AD380E77D2E8C527C3E70AFBC0C150D94D33DFDE0D4CEFEF"
+                   },
+                   {
+                       "id":  "security-privacy:api-security-reviewer",
+                       "name":  "api-security-reviewer",
+                       "pack":  "security-privacy",
+                       "description":  "Use when reviewing server APIs against the OWASP API Top 10: BOLA/IDOR, broken auth, mass assignment, rate limits, SSRF, input validation, error leakage. Not for frontend hardening (→ frontend-xss-csp-hardener), Firebase rules (→ firebase-engineer) or implementing fixes (→ backend).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "audit-context-building",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/backend-api-security/agents/backend-security-coder.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/api-security-reviewer.md",
+                       "lines":  51,
+                       "sha256":  "8D24D22463DD61D24A837DB4C7B7AD6F5429F0CF351B8E73D379D77B90455C29"
+                   },
+                   {
+                       "id":  "security-privacy:ci-pipeline-hardener",
+                       "name":  "ci-pipeline-hardener",
+                       "pack":  "security-privacy",
+                       "description":  "Use when hardening GitHub Actions or CI pipelines: pinned actions, least-privilege GITHUB_TOKEN, OIDC instead of long-lived keys, secret exposure, untrusted-input injection. Not for fixing build failures or releases (→ mobile-release) or app-code audits (→ security).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "agentic-actions-auditor",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/ci-pipeline-hardener.md",
+                       "lines":  53,
+                       "sha256":  "3FF6FB96B0814F9AE92D07486615CA6C7D554048CF31B4C2C0F95AEE59B624CF"
+                   },
+                   {
+                       "id":  "security-privacy:frontend-xss-csp-hardener",
+                       "name":  "frontend-xss-csp-hardener",
+                       "pack":  "security-privacy",
+                       "description":  "Use when web frontend code needs XSS fixes, sanitization, a Content Security Policy, CORS, cookie or security-header hardening. Not for server auth logic (→ api-security-reviewer), mobile apps (→ mobile-app-security-reviewer) or UI design (→ frontend).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "react-best-practices",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/frontend-mobile-security/agents/frontend-security-coder.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/frontend-xss-csp-hardener.md",
+                       "lines":  53,
+                       "sha256":  "DFB1BF179D2BA3C2E5DE5BAFBBF036BB20213CBDE542D32B0AD91B1B546F561C"
+                   },
+                   {
+                       "id":  "security-privacy:gdpr-ccpa-reviewer",
+                       "name":  "gdpr-ccpa-reviewer",
+                       "pack":  "security-privacy",
+                       "description":  "Use when reviewing an app\u0027s data practices against GDPR and CCPA/CPRA: legal bases, rights handling, retention, processors, notices, opt-outs. Not for implementing controls (→ privacy-engineer) and not legal advice; flags issues for counsel.",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/gdpr-ccpa-compliance.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/gdpr-ccpa-reviewer.md",
+                       "lines":  48,
+                       "sha256":  "F21576626B5001EE545A5C485E1B111101A320B163A1583FB2B1B6B2C883BFAF"
+                   },
+                   {
+                       "id":  "security-privacy:mobile-app-security-reviewer",
+                       "name":  "mobile-app-security-reviewer",
+                       "pack":  "security-privacy",
+                       "description":  "Use when reviewing a Flutter, Android or iOS app against OWASP MASVS for storage, WebView, TLS pinning, deep links, permissions and secrets in the app. Not for fixing code (→ flutter-engineer, android-engineer), backend rules (→ firebase-engineer) or releases (→ mobile-release).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "android-apk-source-recovery",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/frontend-mobile-security/agents/mobile-security-coder.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/mobile-app-security-reviewer.md",
+                       "lines":  50,
+                       "sha256":  "D4C3C98BC4A221157F1431576EF7A52AFBD1EC2E9FAD4233D9ED964E6800055F"
+                   },
+                   {
+                       "id":  "security-privacy:privacy-engineer",
+                       "name":  "privacy-engineer",
+                       "pack":  "security-privacy",
+                       "description":  "Use when implementing privacy controls in code: PII inventory and minimization, consent enforcement, retention, deletion/DSAR pipelines, log redaction. Not for legal interpretation (→ gdpr-ccpa-reviewer), security exploits (→ security) or general backend work (→ backend).",
+                       "access":  "write",
+                       "host":  "lib-writer",
+                       "model":  "sonnet",
+                       "tools":  "Read, Grep, Glob, Bash, Edit, Write, Skill",
+                       "skills":  [
+                                      "security-audit",
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "msitarzewski/agency-agents@8ae6164 engineering/engineering-privacy-engineer.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/privacy-engineer.md",
+                       "lines":  51,
+                       "sha256":  "EE27C65029C9D2E93C2537C5B6E6B9E51BA608593128DD1ABBFA0C7CF0EFA56A"
+                   },
+                   {
+                       "id":  "security-privacy:prompt-injection-reviewer",
+                       "name":  "prompt-injection-reviewer",
+                       "pack":  "security-privacy",
+                       "description":  "Use when reviewing LLM and agent features for prompt injection: untrusted input reaching prompts or tool calls, over-broad tool permissions, output handling, data exfiltration paths. Not for generic code audits (→ security) or CI workflow review (→ ci-pipeline-hardener).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "opus",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "agentic-actions-auditor",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/prompt-injection-reviewer.md",
+                       "lines":  52,
+                       "sha256":  "10358733F59E5BC71F112197EF790B1FD406D87D57AFA189FE3F786EA59B065E"
+                   },
+                   {
+                       "id":  "security-privacy:secrets-scanner",
+                       "name":  "secrets-scanner",
+                       "pack":  "security-privacy",
+                       "description":  "Use when you must find leaked secrets in code, config, CI and git history, and produce a rotation plan and prevention gates. Not for general vulnerability audits (→ security) or for rotating credentials itself (the user does that at the provider).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "haiku",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "msitarzewski/agency-agents@8ae6164 security/security-secrets-credential-engineer.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/secrets-scanner.md",
+                       "lines":  53,
+                       "sha256":  "3F36226409F4BEC73D30529E2285C7F093A4426D30C3427A7BDD00A7694908CD"
+                   },
+                   {
+                       "id":  "security-privacy:supply-chain-auditor",
+                       "name":  "supply-chain-auditor",
+                       "pack":  "security-privacy",
+                       "description":  "Use when auditing dependencies for known CVEs, typosquats, lockfile drift, risky install scripts and SBOM gaps, from tools already on PATH. Not for upgrading or refactoring dependencies (→ domain agent) or CI workflow review (→ ci-pipeline-hardener).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "haiku",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "NEW (source VoltAgent dependency-manager is C-grade; rewritten from own expertise)",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/supply-chain-auditor.md",
+                       "lines":  48,
+                       "sha256":  "99143DD60B8D4D2C1D51E3304A1E96AFECAAF81559636D6CA7587BA6D5BCD619"
+                   },
+                   {
+                       "id":  "security-privacy:threat-modeler",
+                       "name":  "threat-modeler",
+                       "pack":  "security-privacy",
+                       "description":  "Use when a feature or architecture needs a STRIDE threat model, data-flow diagram, trust boundaries or attack trees before build. Not for auditing existing code for bugs (→ security) or design trade-offs (→ architect).",
+                       "access":  "read",
+                       "host":  "lib-reader",
+                       "model":  "opus",
+                       "tools":  "Read, Grep, Glob, Skill",
+                       "skills":  [
+                                      "audit-context-building",
+                                      "security-audit",
+                                      "superpowers:verification-before-completion"
+                                  ],
+                       "source":  "wshobson/agents@e66c24f plugins/security-scanning/agents/threat-modeling-expert.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/threat-modeler.md",
+                       "lines":  53,
+                       "sha256":  "D304F30D680353C2A0DDF13C7124F83AB71DFB0EA73DEAA6566FD8268AF8B105"
+                   },
+                   {
+                       "id":  "security-privacy:web-pentester",
+                       "name":  "web-pentester",
+                       "pack":  "security-privacy",
+                       "description":  "Use when the user explicitly authorizes active testing of a local or staging web app/API and wants proven exploits with proof of concept. Not for production or third-party targets, code-only review (→ security) or threat models (→ threat-modeler).",
+                       "access":  "run",
+                       "host":  "lib-runner",
+                       "model":  "opus",
+                       "tools":  "Read, Grep, Glob, Bash, Skill",
+                       "skills":  [
+                                      "security-audit",
+                                      "superpowers:verification-before-completion",
+                                      "webapp-testing"
+                                  ],
+                       "source":  "VoltAgent/awesome-claude-code-subagents@ed74d11 categories/04-quality-security/penetration-tester.md",
+                       "license":  "MIT",
+                       "path":  "packs/security-privacy/agents/web-pentester.md",
+                       "lines":  54,
+                       "sha256":  "5EC0555C89B35838765F0ED5FDE593DA8A1FE7F8248D23F2BDB69AF18F3D1E9C"
+                   }
+               ]
+}

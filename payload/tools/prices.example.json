@@ -1,0 +1,14 @@
+{
+  "$comment": "EXAMPLE ONLY. These are placeholders, not real prices. Copy this file, replace every null with the per-million-token price from YOUR provider's price list, and replace the model key with the exact model id shown in the report. A model that is missing here, or has a null needed field, is reported as 'not configured'. Nothing in this repository fetches prices.",
+  "currency": "USD",
+  "unit": "per_million_tokens",
+  "models": {
+    "REPLACE-WITH-EXACT-MODEL-ID": {
+      "input": null,
+      "output": null,
+      "cache_read": null,
+      "cache_write_5m": null,
+      "cache_write_1h": null
+    }
+  }
+}

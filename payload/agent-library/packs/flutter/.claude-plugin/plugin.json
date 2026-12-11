@@ -1,0 +1,9 @@
+{
+    "name":  "flutter",
+    "version":  "0.1.0",
+    "description":  "Flutter specialists: build fixes, widget review, state management, performance profiling, platform channels, testing.",
+    "author":  {
+                   "name":  "local"
+               },
+    "license":  "MIT"
+}

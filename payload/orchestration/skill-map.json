@@ -1,0 +1,160 @@
+{
+    "$comment":  "Single source for skill-to-agent assignments and default models. Agent \"## Skills\" sections and frontmatter \"model\" must match (tools/Test-ClaudeSetup.ps1 checks this). Superpowers skills are required; every other skill is optional and skipped when not installed.",
+    "required":  [
+                     "orchestrate",
+                     "superpowers:brainstorming",
+                     "superpowers:diagnosing-superpowers",
+                     "superpowers:dispatching-parallel-agents",
+                     "superpowers:executing-plans",
+                     "superpowers:finishing-a-development-branch",
+                     "superpowers:receiving-code-review",
+                     "superpowers:requesting-code-review",
+                     "superpowers:subagent-driven-development",
+                     "superpowers:systematic-debugging",
+                     "superpowers:test-driven-development",
+                     "superpowers:using-git-worktrees",
+                     "superpowers:verification-before-completion",
+                     "superpowers:writing-plans",
+                     "superpowers:writing-skills"
+                 ],
+    "optional":  [
+                     "agentic-actions-auditor",
+                     "android-apk-source-recovery",
+                     "audit-context-building",
+                     "brandkit",
+                     "flutter-ci-cd",
+                     "flutter-mobile-polish",
+                     "frontend-design",
+                     "gpt-tasteskill",
+                     "graphify",
+                     "humanizer:humanizer",
+                     "imagegen-frontend-mobile",
+                     "minimalist-skill",
+                     "project-security-auditor:project-security-auditor",
+                     "react-best-practices",
+                     "redesign-skill",
+                     "security-audit",
+                     "soft-skill",
+                     "ui-ux-pro-max",
+                     "webapp-testing",
+                     "web-design-guidelines"
+                 ],
+    "agents":  {
+                   "frontend":  [
+                                    "frontend-design",
+                                    "ui-ux-pro-max",
+                                    "soft-skill",
+                                    "minimalist-skill",
+                                    "gpt-tasteskill",
+                                    "redesign-skill",
+                                    "web-design-guidelines",
+                                    "react-best-practices",
+                                    "webapp-testing",
+                                    "superpowers:test-driven-development",
+                                    "superpowers:systematic-debugging",
+                                    "superpowers:verification-before-completion",
+                                    "superpowers:receiving-code-review"
+                                ],
+                   "backend":  [
+                                   "graphify",
+                                   "react-best-practices",
+                                   "superpowers:test-driven-development",
+                                   "superpowers:systematic-debugging",
+                                   "superpowers:verification-before-completion",
+                                   "superpowers:receiving-code-review"
+                               ],
+                   "security":  [
+                                    "security-audit",
+                                    "agentic-actions-auditor",
+                                    "audit-context-building",
+                                    "android-apk-source-recovery",
+                                    "project-security-auditor:project-security-auditor",
+                                    "superpowers:systematic-debugging",
+                                    "superpowers:verification-before-completion",
+                                    "superpowers:receiving-code-review"
+                                ],
+                   "android-engineer":  [
+                                            "superpowers:test-driven-development",
+                                            "superpowers:systematic-debugging",
+                                            "superpowers:verification-before-completion",
+                                            "superpowers:receiving-code-review"
+                                        ],
+                   "flutter-engineer":  [
+                                            "flutter-mobile-polish",
+                                            "ui-ux-pro-max",
+                                            "superpowers:test-driven-development",
+                                            "superpowers:systematic-debugging",
+                                            "superpowers:verification-before-completion",
+                                            "superpowers:receiving-code-review"
+                                        ],
+                   "firebase-engineer":  [
+                                             "security-audit",
+                                             "superpowers:test-driven-development",
+                                             "superpowers:systematic-debugging",
+                                             "superpowers:verification-before-completion",
+                                             "superpowers:receiving-code-review"
+                                         ],
+                   "mobile-release":  [
+                                          "flutter-ci-cd",
+                                          "agentic-actions-auditor",
+                                          "superpowers:systematic-debugging",
+                                          "superpowers:verification-before-completion"
+                                      ],
+                   "code-reviewer":  [
+                                         "security-audit",
+                                         "web-design-guidelines",
+                                         "react-best-practices",
+                                         "agentic-actions-auditor",
+                                         "superpowers:verification-before-completion"
+                                     ],
+                   "verifier":  [
+                                    "webapp-testing",
+                                    "superpowers:verification-before-completion"
+                                ],
+                   "architect":  [
+                                     "graphify",
+                                     "audit-context-building",
+                                     "superpowers:writing-plans"
+                                 ],
+                   "docs-writer":  [
+                                       "humanizer:humanizer",
+                                       "superpowers:verification-before-completion"
+                                   ],
+                   "lib-reader":  [
+                                      "superpowers:verification-before-completion"
+                                  ],
+                   "lib-runner":  [
+                                      "superpowers:verification-before-completion"
+                                  ],
+                   "lib-writer":  [
+                                      "superpowers:test-driven-development",
+                                      "superpowers:verification-before-completion"
+                                  ]
+               },
+    "readOnly":  [
+                     "code-reviewer",
+                     "verifier",
+                     "architect",
+                     "lib-reader",
+                     "lib-runner"
+                 ],
+    "mainOnly":  [
+                     "orchestrate",
+                     "brandkit",
+                     "imagegen-frontend-mobile",
+                     "superpowers:brainstorming",
+                     "superpowers:writing-plans",
+                     "superpowers:subagent-driven-development",
+                     "superpowers:executing-plans",
+                     "superpowers:dispatching-parallel-agents",
+                     "superpowers:requesting-code-review",
+                     "superpowers:finishing-a-development-branch",
+                     "superpowers:using-git-worktrees",
+                     "superpowers:writing-skills",
+                     "superpowers:diagnosing-superpowers"
+                 ],
+    "notes":  {
+                  "optional-skills":  "See docs/skills.md for where each optional skill comes from. None ships with this project.",
+                  "read-only":  "readOnly agents have no Edit/Write. Bash (where present) is limited by instruction to read/run commands; this is a soft limit, not enforced by the harness."
+              }
+}

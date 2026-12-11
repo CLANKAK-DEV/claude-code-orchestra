@@ -1,0 +1,77 @@
+{
+  "$comment": "Privacy profiles merged into ~/.claude/settings.json by install.ps1. Rules are only ever added, never removed from the user's settings. See PRIVACY.md for what each setting does and what it cannot do.",
+  "standard": {
+    "description": "Turns off optional telemetry, error reporting, feedback uploads and surveys. Blocks Claude's file tools from reading browser profiles, password and key stores, and common credential files.",
+    "env": {
+      "DISABLE_TELEMETRY": "1",
+      "DISABLE_ERROR_REPORTING": "1",
+      "DISABLE_FEEDBACK_COMMAND": "1",
+      "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY": "1"
+    },
+    "deny": [
+      "Read(~/.claude/.credentials.json)",
+      "Read(~/.ssh/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.azure/**)",
+      "Read(~/.config/gcloud/**)",
+      "Read(~/.kube/**)",
+      "Read(~/.docker/config.json)",
+      "Read(~/.netrc)",
+      "Read(~/.git-credentials)",
+      "Read(~/.npmrc)",
+      "Read(~/.pypirc)",
+      "Read(~/AppData/Local/Google/Chrome/**)",
+      "Read(~/AppData/Local/Chromium/**)",
+      "Read(~/AppData/Local/Microsoft/Edge/**)",
+      "Read(~/AppData/Local/BraveSoftware/**)",
+      "Read(~/AppData/Local/Vivaldi/**)",
+      "Read(~/AppData/Roaming/Mozilla/**)",
+      "Read(~/AppData/Roaming/Opera Software/**)",
+      "Read(~/AppData/Roaming/Microsoft/Credentials/**)",
+      "Read(~/AppData/Roaming/Microsoft/Protect/**)",
+      "Read(~/Library/Application Support/Google/Chrome/**)",
+      "Read(~/Library/Application Support/Chromium/**)",
+      "Read(~/Library/Application Support/Microsoft Edge/**)",
+      "Read(~/Library/Application Support/BraveSoftware/**)",
+      "Read(~/Library/Application Support/Firefox/**)",
+      "Read(~/Library/Safari/**)",
+      "Read(~/Library/Cookies/**)",
+      "Read(~/Library/Keychains/**)",
+      "Read(~/.config/google-chrome/**)",
+      "Read(~/.config/chromium/**)",
+      "Read(~/.config/microsoft-edge/**)",
+      "Read(~/.config/BraveSoftware/**)",
+      "Read(~/.mozilla/**)",
+      "Read(~/.local/share/keyrings/**)"
+    ],
+    "ask": []
+  },
+  "strict": {
+    "description": "Everything in standard, plus: no non-essential traffic at all (this also stops auto-updates and feature flags), web fetches and searches need your approval, .env and key files are unreadable, and bypass mode is disabled.",
+    "inherits": "standard",
+    "env": {
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+    },
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/*.pem)",
+      "Read(**/*.p12)",
+      "Read(**/*.pfx)",
+      "Read(**/*.keystore)",
+      "Read(**/*.jks)"
+    ],
+    "ask": [
+      "WebFetch",
+      "WebSearch"
+    ],
+    "disableBypassPermissionsMode": true
+  },
+  "none": {
+    "description": "Installs agents and tools only; leaves privacy settings untouched.",
+    "env": {},
+    "deny": [],
+    "ask": []
+  }
+}

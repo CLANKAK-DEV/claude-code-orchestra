@@ -1,0 +1,9 @@
+{
+    "name":  "firebase-data",
+    "version":  "0.1.0",
+    "description":  "Firebase and database specialists: Firestore modeling and rules audits, FCM, Firebase cost, Postgres tuning, schema design, migration planning.",
+    "author":  {
+                   "name":  "local"
+               },
+    "license":  "MIT"
+}

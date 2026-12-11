@@ -1,0 +1,9 @@
+{
+    "name":  "qa-testing",
+    "version":  "0.1.0",
+    "description":  "QA specialists: Playwright e2e, load testing, flaky tests, a11y automation, visual regression, test gaps, chaos, exploratory, unit/component/contract tests, silent failures, test strategy, cross-browser.",
+    "author":  {
+                   "name":  "local"
+               },
+    "license":  "MIT"
+}
